@@ -1,0 +1,2 @@
+# Shell entry points must work on Linux after Windows checkouts.
+*.sh text eol=lf
